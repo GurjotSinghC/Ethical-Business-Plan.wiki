@@ -1,141 +1,108 @@
-# 🛰️ CrimeData Inc. Mission & Strategy
-
-## 🚨 Mission
-
-At **CrimeData Inc.**, we aim to pioneer public safety by giving law enforcement the tools they need to prevent crime *before* it happens. By leveraging **big data** and **AI**, we empower cities to become proactive rather than reactive.
-
-We're a cutting-edge analytics company with the goal of making cities safer through **real-time data analysis** and **predictive policing**. Our mission includes:
-
-- Using **AI-driven insights** to identify high-risk areas  
-- Optimizing law enforcement responses  
-- Reducing crime rates across regions
-
-### 🔍 Data Collection
-
-Our platform integrates data from multiple sources:
-
-- **Public records** (e.g., police reports, social media)  
-- **Partnered government agencies** (e.g., 911 calls, surveillance feeds)  
-- **Real-time updates** from law enforcement  
-
-### 🔮 Predictive AI
-
-Our proprietary AI model:
-
-- Detects patterns in crime rates  
-- Forecasts when and where crimes are likely to occur  
-- Assigns risk scores to city regions  
-- Recommends optimized patrol routes  
-- Generates reports on response gaps and coverage  
-
-### 🗺️ Visualization
-
-We provide an **interactive map** to:
-
-- Display high-risk zones  
-- Show live updates  
-- Visualize patrol efficiency  
+# 🛰️ Crime Data Inc Entrepreneurial Report
+**Author:** Gurjot Singh  
+**Date:** September 2024  
 
 ---
 
-## 🎯 Objective & Key Results
+## 🔹 0. Company Summary
 
-- **Goal**: Improve police response times by **15%** within the first year  
-- **Model Improvement**: Increase accuracy by gathering feedback and expanding datasets  
-- **Stakeholders**:
-  - **Law Enforcement** – system users and data providers  
-  - **Residents** – impacted by predictive policing  
-  - **Local Government** – funders and oversight bodies
+**CrimeData Inc** is a data analytics company focused on crime and community safety. Through our software, we provide tools for city and national governments to **predict, prevent, and respond** to criminal activity.
 
-### 👣 Key Outcomes
+### 🔧 What We Do:
+- Ingest public statistical data (population, density, crime trends)
+- Generate **risk ratings** for locations (e.g., “Coordinates X,Y have risk rating Z”)
+- Offer **cloud-based software** with on-site hosting for large cities like Los Angeles
 
-- Optimize patrol routes using AI insights  
-- Provide real-time updates to law enforcement  
-- Demonstrate system effectiveness via measurable results  
+### 🔒 Privacy & Security:
+- **Anonymization** of suspect and resident data
+- Data stored locally with cities, never accessed directly by CrimeData Inc
+- Privacy protection to **prevent profiling**
 
----
-
-## 📊 Metrics
-
-To evaluate our system, we will:
-
-- **Track response times** before and after AI patrol route implementation  
-- **Measure communication** improvements between law enforcement and our system  
-- **Refine AI model** to improve high-risk zone prediction  
-
-### 🧪 Experiment Outline
-
-1. **Baseline Data Collection**  
-   - Gather historical response time data  
-   - Weight high-priority incidents (e.g., assault, robbery) more heavily
-
-2. **6-Month Pilot Test**  
-   - Deploy AI patrol route suggestions  
-   - Monitor improvements and gather usage data
-
-3. **Post-Pilot Evaluation**  
-   - Analyze response time changes  
-   - Look for correlations between AI suggestions and response efficiency
-
-### 📈 Expected Outcome
-
-- **15% decrease** in average response time for high-priority incidents
+### 🧑‍🤝‍🧑 Stakeholders:
+- **City residents** – their data powers the system
+- **City councils** – our direct customers
+- **National regulators** – for compliance oversight
 
 ---
 
-## 🧭 Ethical Impact
+## 🎯 1. Objective and Key Result (OKR)
 
-### 🔐 Privacy Concerns
+**OKR**: Ensure crime risk assessments are **free from racial profiling** while maintaining **accuracy and fairness**
 
-We recognize the **ethical implications** of data collection and predictive policing. In particular:
+### ⚖️ Why This Matters:
+- **Ethical & legal responsibility** to avoid bias
+- Potential backlash could threaten **government contracts**
+- Software must avoid bias based on **race, gender, or age**
 
-- **Lack of consent** from the public could create mistrust  
-- **Data misuse** could lead to discrimination or over-policing  
-
-#### ⚖️ Legal Reference
-
-A relevant case:  
-> **Patel v. Facebook** — violation of Illinois’ *Biometric Information Privacy Act (BIPA)* due to unauthorized data collection.  
-[Read more →](https://epic.org/wp-content/uploads/amicus/bipa/patel-v-facebook/Patel-v-FB-9th-Cir-Opinion.pdf)
+🧠 **Insight**: Young unemployed men statistically have higher criminal activity rates (RAND, 2023), but this must be contextualized to avoid unjust profiling.
 
 ---
 
-## 📌 Stakeholder Risk Table
+## 📊 2. Metrics & Experimentation
 
-| **Stakeholder**    | **Financial Risk** | **Privacy Risk** |
-|--------------------|--------------------|------------------|
-| Law Enforcement    | Low                | Mid              |
-| Residents          | Low                | High             |
-| Local Government   | High               | Low              |
+### 🎓 Key Metric:
+- **Community involvement** and **feedback** after pilot deployments
 
-### Stakeholder Notes
+#### 🧪 Survey Questions:
+1. "Do you believe unjust arrests have happened because of Crime Data Inc?"
+2. "Do you believe that Crime Data Inc is having a positive effect in your community?"
 
-- **Law Enforcement**: Faces moderate privacy concerns (e.g., real-time location tracking), but low financial impact  
-- **Residents**: Not financially impacted, but high privacy risk due to potential over-policing  
-- **Local Government**: Faces high financial risk as main funders, but low direct privacy risk  
+Survey will use **random sampling** to minimize error ([Ponto, 2015](https://pubmed.ncbi.nlm.nih.gov/26649250/)).
+
+### ⚖️ Arrest Distribution Metric:
+Track **arrests in wealthy ZIP codes** vs. **Opportunity Zones** (federally designated low-income areas).  
+> A skew toward Opportunity Zones may indicate systemic bias.
 
 ---
 
-## 🛡️ Ethical Safeguards
+## ⚠️ 3. Ethical Impact(s)/Issue(s)
 
-To address ethical risks, we will:
+| **Stakeholder**   | **Financial Risk** | **Privacy Risk** | **Conflict of Interest** |
+|------------------|--------------------|------------------|--------------------------|
+| City Customer    | Mid                | Low              | High                     |
+| Residents        | Mid                | High             | Low                      |
+| Company (CDI)    | High               | Low              | High                     |
 
-- **Anonymize all personal data**  
-  - No names, faces, gender, or personally identifying markers  
-- **Be audited by 3rd parties**  
-  - Ensure transparency and accountability  
-- **Involve local government in system reviews**  
-  - Build trust with stakeholders and the public  
+### 🧩 Key Issues:
+- **Privacy risk** for residents due to data collection  
+- **Financial/legal risk** for CDI from wrongful arrest lawsuits  
+- **Conflict of interest** with DA's office using our data in prosecutions
 
-### 🧊 Data Privacy Example
+**Case Reference**: *Herrera v. Raoul* – highlighted concerns around using predictive policing as probable cause.
 
-We’re inspired by:  
-> **Uber Movement** – An initiative using anonymized trip data to help cities understand traffic patterns.  
-[Learn more →](https://www.uber.com/blog/kepler-data-visualization-traffic-safety/)
+---
+
+## 🛡️ 4. Ethical Safeguards
+
+### 1. 📋 Bias Mitigation Audits
+- Implement **bias detection algorithms**
+- Audit usage **twice a year** with trusted **3rd-party firms**
+- Monitor queries for **location clustering abuse**
+
+> *Audit firm must be community-trusted or community-based.*
+
+### 2. 📉 Maintain <10% False Positive Rate
+- Train a **classification model** to:
+  - Predict crime
+  - Control for racial/gender bias
+- Continuous improvement to meet accuracy thresholds
+
+### 3. 🧠 Independent Expert Panel
+- **Lawyer** – for legal compliance
+- **Pastor** – ethical/community voice
+- **Mathematicians/Computer Scientists** – technical review
+
+> Inspired by the **Belmont Report (1979)** — encourages **diverse perspectives** in ethical evaluation.
 
 ---
 
 ## 📚 References
 
-1. **UNITED STATES COURT OF APPEALS FOR THE NINTH CIRCUIT** – [Patel v. Facebook PDF](https://epic.org/wp-content/uploads/amicus/bipa/patel-v-facebook/Patel-v-FB-9th-Cir-Opinion.pdf)  
-2. **Uber Technologies, Inc.** – ["Visualizing Traffic Safety with Uber Movement"](https://www.uber.com/blog/kepler-data-visualization-traffic-safety/)
+1. [ACM Code of Ethics](https://www.acm.org/binaries/content/assets/about/acm-code-of-ethics-booklet.pdf) – Association for Computing Machinery  
+2. [RAND Study (2023)](https://www.rand.org/news/press/2023/11/08.html) – Unemployed young men & criminal records  
+3. Ponto, J. (2015). [Understanding and Evaluating Survey Research](https://pubmed.ncbi.nlm.nih.gov/26649250/) – *Journal of Advanced Practice in Oncology*  
+4. *Herrera v. Raoul*, No. 23-1793 – U.S. Court of Appeals for the Seventh Circuit  
+5. The Belmont Report (1979) – [Ethical Principles for Human Research](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html)
+
+---
+
